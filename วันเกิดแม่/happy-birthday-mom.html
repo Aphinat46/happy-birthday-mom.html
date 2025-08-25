@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สุขสันต์วันเกิดคุณแม่ 💐</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      max-width: 500px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    h1 {
+      font-size: 2.2em;
+      color: #e91e63;
+    }
+    p {
+      font-size: 1.2em;
+      color: #444;
+    }
+    .heart {
+      font-size: 2em;
+      color: red;
+      animation: heartbeat 1.5s infinite;
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>สุขสันต์วันเกิดนะครับคุณแม่ 🎂</h1>
+    <p>ขอให้แม่มีความสุข สุขภาพแข็งแรง<br>
+    คิดสิ่งใดสมปรารถนา<br>
+    อยู่กับลูก ๆ ไปนาน ๆ เลยนะครับ 💖</p>
+    <div class="heart">❤️</div>
+  </div>
+</body>
+</html>
